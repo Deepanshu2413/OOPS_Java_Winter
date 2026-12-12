@@ -1,0 +1,18 @@
+problem_name,problem_statement,mcq_statement,option1,option2,option3,option4,correct_option,explanation
+Abstraction vs Encapsulation,Which statement correctly distinguishes Abstraction from Encapsulation in Java OOP?,Choose the correct option,Abstraction hides data; Encapsulation hides complexity,Abstraction is design-level (hiding complexity); Encapsulation is implementation-level (hiding state),Encapsulation requires abstract classes only,Both terms mean hiding private fields with getters,option2,"Abstraction exposes what an object does via abstract types/interfaces, while encapsulation bundles fields and methods to protect internal state."
+Field Resolution vs Method Dispatch,"What is the output of the following Java code?
+
+```java
+class A { int x = 1; void show() { System.out.print(""A""); } }
+class B extends A { int x = 2; void show() { System.out.print(""B""); } }
+A ref = new B();
+System.out.print(ref.x + "" "");
+ref.show();
+```",Choose the correct option,2 B,1 A,1 B,2 A,option3,"Fields are resolved at compile time using the reference type A (1), whereas overridden instance methods use dynamic dispatch on the runtime object B (B)."
+Interface Default Diamond Conflict,How does a Java class resolve a conflict when two implemented interfaces declare the same default method hello()?,Choose the correct option,The compiler picks the first interface listed in implements,The class must override hello() and may delegate via InterfaceName.super.hello(),Implementing multiple interfaces is disallowed in Java,Both default methods execute automatically,option2,Java requires the implementing class to override conflicting default methods explicitly and optionally invoke InterfaceA.super.hello().
+Covariant Return Types,Which rule governs Covariant Return Types in Java method overriding?,Choose the correct option,Applies to both primitive and reference return types,An overriding method may return a subtype of the parent's reference return type,Allows throwing broader checked exceptions,Works only on static methods,option2,"Since Java 5, an overriding method can narrow a reference return type to a subclass, avoiding caller casts."
+Final Reference Behavior,"Which statements are true about the declaration below?
+
+```java
+final List<String> list = new ArrayList<>();
+```",Choose the correct option(s),list = new ArrayList<>(); causes a compile-time error,"list.add(""Java""); is allowed at compile time and run time",The ArrayList object becomes deeply immutable,Elements added to list automatically become final,"option1,option2","final locks the reference variable so it cannot point to another object, but it does not make the underlying mutable ArrayList immutable."

@@ -70,3 +70,21 @@ Design and implement an extensible, thread-safe **Vending Machine Low-Level Desi
 ### Expected Output
 Prints clean step-by-step Vending Machine state transitions, change returned, caught checked exceptions, and updated inventory counts.
 
+
+---
+
+---
+
+## Topic-Wise Mini Practice Problems (10.1 – 10.9)
+
+- **10.1 Advanced Java MCQ Assessment** ([`McqVerify.java`](Topic_Practice/McqVerify.java)): Write a snippet verifying Integer cache (127 == 127 vs 128 == 128) and compile-time String constant folding.
+- **10.2 Output Prediction Questions** ([`OutputVerify.java`](Topic_Practice/OutputVerify.java)): Trace and verify the output of post-increment, pre-increment, and field-hiding vs method-overriding.
+- **10.3 Debugging Questions** ([`DebugFix.java`](Topic_Practice/DebugFix.java)): Fix a ConcurrentModificationException bug when removing strings starting with "a" from a List.
+- **10.4 OOP Scenario-Based Interview Questions** ([`ScenarioDemo.java`](Topic_Practice/ScenarioDemo.java)): Design a flexible PaymentSystem using PaymentMethod interface + constructor injection (Strategy + DIP).
+- **10.5 Collections and HashMap Coding Problems** ([`TwoSumMini.java`](Topic_Practice/TwoSumMini.java)): Solve Two Sum in O(n) time using a single-pass HashMap<Integer, Integer>.
+- **10.6 String Manipulation and Object Comparison Problems** ([`CompressMini.java`](Topic_Practice/CompressMini.java)): Implement run-length string compression ("aaabcc" -> "a3b1c2") using StringBuilder.
+- **10.7 Multithreading Coding Problems** ([`ThreadPoolCounter.java`](Topic_Practice/ThreadPoolCounter.java)): Increment a shared AtomicInteger counter across 100 submitted tasks in a fixed thread pool.
+- **10.8 SOLID and Design Pattern Implementation Questions** ([`ObserverPatternMini.java`](Topic_Practice/ObserverPatternMini.java)): Implement an order status notification publisher using the Observer pattern.
+- **10.9 Assessment Strategy and Tips** ([`EdgeCaseSafe.java`](Topic_Practice/EdgeCaseSafe.java)): Demonstrate defensive edge-case handling (null, empty array, single element) in a findMax helper.
+
+**Module 10 Bulk MCQs CSV:** [`Module_10_MCQs.csv`](Module_10_MCQs.csv)

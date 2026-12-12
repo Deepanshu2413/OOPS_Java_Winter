@@ -58,3 +58,25 @@ Build an interactive Workflow & Audit Engine demonstrating key GoF Behavioral pa
 ### Expected Output
 Prints undoable text edits, automatic observer alerts on state transitions, template method execution trace, enum operations, and reflection scan of `@Audited` methods.
 
+
+---
+
+---
+
+## Topic-Wise Mini Practice Problems (8.1 – 8.13)
+
+- **8.1 Introduction to Design Patterns** ([`PatternIntro.java`](Topic_Practice/PatternIntro.java)): Identify and demonstrate a simple Strategy interface used to format log lines as plain text or JSON.
+- **8.2 Creational Patterns** ([`BuilderMini.java`](Topic_Practice/BuilderMini.java)): Implement a fluent Builder for an immutable Meal(drink, mainDish) object.
+- **8.3 Structural Patterns** ([`FacadeMini.java`](Topic_Practice/FacadeMini.java)): Implement a simple Facade class HomeTheater hiding Amplifier and Screen startup calls behind watchMovie().
+- **8.4 Behavioral Patterns** ([`ObserverMini.java`](Topic_Practice/ObserverMini.java)): Implement an Observer PriceAlert subscribed to a StockTicker subject.
+- **8.5 Thread-Safe Singleton Implementation** ([`SingletonHolder.java`](Topic_Practice/SingletonHolder.java)): Implement a lazy, lock-free thread-safe Singleton using the Bill Pugh static inner Holder class.
+- **8.6 Factory vs Abstract Factory** ([`FactoryMini.java`](Topic_Practice/FactoryMini.java)): Write a Factory Method ShapeFactory.of("CIRCLE") returning a Shape instance.
+- **8.7 Strategy vs State** ([`StateMini.java`](Topic_Practice/StateMini.java)): Model a TrafficSignal State transition (Red -> Green -> Red) where each state sets the next state.
+- **8.8 Decorator vs Inheritance** ([`DecMini.java`](Topic_Practice/DecMini.java)): Wrap a PlainText message in a BracketDecorator dynamically at runtime to print "[Hello]".
+- **8.9 Reflection and Annotations Fundamentals** ([`ReflMini.java`](Topic_Practice/ReflMini.java)): Declare a @Retention(RUNTIME) @Tag annotation and read its value from a method via Reflection.
+- **8.10 Enums and Their Advanced Usage** ([`EnumMini.java`](Topic_Practice/EnumMini.java)): Create an Enum Role(int level) with a method boolean isAdmin() and EnumSet usage.
+- **8.11 Records and Sealed Classes** ([`SealedMini.java`](Topic_Practice/SealedMini.java)): Create a sealed interface Result permits Success, Failure using records and handle both in switch.
+- **8.12 Basic Introduction to Serialization** ([`SerMini.java`](Topic_Practice/SerMini.java)): Serialize and deserialize a Creds object with a transient token field to an in-memory byte array.
+- **8.13 Design Patterns in Real-World Java Frameworks** ([`FrameworkPatternMini.java`](Topic_Practice/FrameworkPatternMini.java)): Demonstrate Java's built-in Decorator pattern using BufferedReader wrapping StringReader (or FileReader).
+
+**Module 8 Bulk MCQs CSV:** [`Module_08_MCQs.csv`](Module_08_MCQs.csv)

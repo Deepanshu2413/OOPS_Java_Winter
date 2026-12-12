@@ -1,6 +1,9 @@
-# OOPS Java Winter — Lab Problem Statements & Solutions (`LAB_problem_code`)
+# OOPS Java Winter — Lab & Topic-Wise Practice Code (`LAB_problem_code`)
 
-This directory contains **30 lab problem statements** (3 per module across Modules 1–10) along with self-contained, verified Java implementations targeting JDK 21+ (verified on OpenJDK 23).
+This directory contains **30 in-class lab problem statements** (3 per module), **149 topic-wise mini practice Java programs** (inside each module's `Topic_Practice/` subfolder), and **per-module CodeChef bulk-format MCQ CSVs** (`Module_XX_MCQs.csv`) across Modules 1–10 targeting JDK 21+ (verified on OpenJDK 23).
+
+- Combined CodeChef Bulk Import CSV (all 50 MCQs): [`../MCQs_CodeChef_Bulk_Import_Ready.csv`](../MCQs_CodeChef_Bulk_Import_Ready.csv)
+- Combined CSV with `module_number` column: [`../MCQs_CodeChef_Bulk_All_Modules.csv`](../MCQs_CodeChef_Bulk_All_Modules.csv)
 
 ## How to Run Any Lab Program
 

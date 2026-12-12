@@ -68,3 +68,26 @@ Build a secure Session Snapshot serializer and Java 21 event classifier that pro
 ### Expected Output
 Confirms `static` field is not part of serialized state, `transient` secret is restored via custom `writeObject`/`readObject`, `GatewayConfig` maintains singleton identity via `readResolve()`, and prints pattern-matched audit classifications.
 
+
+---
+
+---
+
+## Topic-Wise Mini Practice Problems (9.1 – 9.14)
+
+- **9.1 JVM Architecture** ([`JvmArchStats.java`](Topic_Practice/JvmArchStats.java)): Print available CPU cores for the JVM execution engine alongside initial and max heap memory.
+- **9.2 Class Loading, Linking and Initialization** ([`ClassInitOrder.java`](Topic_Practice/ClassInitOrder.java)): Observe static field initialization order when loading a class for the first time.
+- **9.3 Class Loader Delegation Model** ([`LoaderHierarchy.java`](Topic_Practice/LoaderHierarchy.java)): Print the Bootstrap (null), Platform, and Application ClassLoaders using getClassLoader().
+- **9.4 JVM Memory Areas** ([`MemAreasDemo.java`](Topic_Practice/MemAreasDemo.java)): Use ManagementFactory to inspect current Heap vs Non-Heap (Metaspace) memory usage in KB.
+- **9.5 Garbage Collection Algorithms and Collectors** ([`GcStatsDemo.java`](Topic_Practice/GcStatsDemo.java)): Query ManagementFactory.getGarbageCollectorMXBeans() to print the active GC collectors and counts.
+- **9.6 G1 Garbage Collector Overview** ([`G1Check.java`](Topic_Practice/G1Check.java)): Print whether G1 GC is active in the current JVM via GarbageCollectorMXBean names.
+- **9.7 Memory Leaks and OutOfMemoryError** ([`ErrorDiag.java`](Topic_Practice/ErrorDiag.java)): Demonstrate catching StackOverflowError cleanly in a diagnostic test while avoiding unbounded Heap leaks.
+- **9.8 Just-In-Time (JIT) Compilation** ([`JitWarmup.java`](Topic_Practice/JitWarmup.java)): Run a warm-up loop followed by a timed loop to show hot-method JIT execution speed.
+- **9.9 Java I/O and NIO Fundamentals** ([`NioQuick.java`](Topic_Practice/NioQuick.java)): Create a temp file via NIO.2 Files.createTempFile, write a string, read it back, and delete it.
+- **9.10 Byte Streams vs Character Streams** ([`StreamBridge.java`](Topic_Practice/StreamBridge.java)): Convert UTF-8 bytes into characters explicitly using InputStreamReader(ByteArrayInputStream, UTF_8).
+- **9.11 File Handling Using Java** ([`FileLinesDemo.java`](Topic_Practice/FileLinesDemo.java)): Use java.nio.file.Files.write and Files.readAllLines on a temporary file to process multiple lines.
+- **9.12 Serialization and Deserialization** ([`ReadResolveDemo.java`](Topic_Practice/ReadResolveDemo.java)): Implement readResolve() on a Serializable Singleton so deserialization returns the exact same instance.
+- **9.13 Try-with-Resources** ([`ReverseCloseOrder.java`](Topic_Practice/ReverseCloseOrder.java)): Open two AutoCloseable resources in one try header and verify reverse close order (second closes first).
+- **9.14 Modern Java Features** ([`ModernCombo.java`](Topic_Practice/ModernCombo.java)): Use Java 15 text blocks, Java 16 record, and Java 21 pattern-matching switch together.
+
+**Module 9 Bulk MCQs CSV:** [`Module_09_MCQs.csv`](Module_09_MCQs.csv)

@@ -1,0 +1,12 @@
+problem_name,problem_statement,mcq_statement,option1,option2,option3,option4,correct_option,explanation
+JIT Compiler Role,Which JVM component compiles frequently executed bytecode into native machine code at run time?,Choose the correct option,Class Loader,Bytecode Verifier,JIT Compiler,Interpreter,option3,The Just-In-Time (JIT) compiler profiles hot bytecode paths and compiles them into native machine code for high performance.
+Narrowing Byte Overflow,"What is the output of the following Java code?
+
+```java
+int a = 130;
+byte b = (byte) a;
+System.out.println(b);
+```",Choose the correct option,130,127,-126,Compile-time error,option3,"Explicit narrowing from int 130 wraps around the signed 8-bit byte range (-128 to 127), resulting in -126."
+Java Pass-by-Value Reference,"In Java, what happens when an object reference parameter is reassigned to a new object inside a method?",Choose the correct option,The caller's reference points to the new object,The caller's original reference stays unchanged,A compile-time error occurs,The JVM throws ClassCastException,option2,"Java is strictly pass-by-value: methods receive a copy of the reference, so reassigning the parameter does not rebind the caller's variable."
+Constructor Chaining Rules,Which of the following statements about Java constructors are true?,Choose the correct option(s),this() must be the first statement in a constructor,Constructors can be marked static or final,Defining any constructor prevents the compiler from generating a default no-arg constructor,Constructors must specify a void return type,"option1,option3","this() must appear first inside a constructor, and adding a custom constructor suppresses the automatic default constructor. Constructors cannot be static, final, or have a return type."
+Class Initialization Order,"What is the exact initialization order when a class containing static blocks, instance blocks, and a constructor is instantiated for the first time?",Choose the correct option,Constructor -> Static block -> Instance variables,Static block -> Instance variables and blocks -> Constructor,Instance blocks -> Static block -> Constructor,Local variables -> Constructor -> Static block,option2,"Static blocks run once when the class initializes, followed by instance initializers/variables and then the constructor per object."

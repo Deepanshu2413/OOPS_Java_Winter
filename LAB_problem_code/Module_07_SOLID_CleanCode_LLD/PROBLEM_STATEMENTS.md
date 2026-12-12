@@ -65,3 +65,26 @@ Design and implement a modular **Parking Lot Low-Level Design** and verify every
 ### Expected Output
 Prints each unit test's `[PASS]` status and summary report (`4/4 tests passed`), proving the Parking Lot LLD handles normal and edge cases cleanly.
 
+
+---
+
+---
+
+## Topic-Wise Mini Practice Problems (7.1 – 7.14)
+
+- **7.1 Introduction to Clean Code and Maintainable Software** ([`CleanNaming.java`](Topic_Practice/CleanNaming.java)): Refactor an unclear method double c(double p, int q) into a clean, named calculateTotalWithTax(double unitPrice, int quantity) method.
+- **7.2 Tight Coupling vs Loose Coupling** ([`CouplingDemo.java`](Topic_Practice/CouplingDemo.java)): Replace a hardcoded ConsoleLogger inside ReportJob with a Logger interface passed via constructor.
+- **7.3 High Cohesion and Low Coupling** ([`CohesionDemo.java`](Topic_Practice/CohesionDemo.java)): Keep TaxCalculator cohesive (only tax logic) separate from InvoicePrinter (only output formatting).
+- **7.4 SOLID Principles** ([`SolidOcp.java`](Topic_Practice/SolidOcp.java)): Apply Open/Closed Principle (OCP) using a FeeRule interface so new fee types do not edit Checkout.
+- **7.5 Composition over Inheritance** ([`CompOverInh.java`](Topic_Practice/CompOverInh.java)): Compose an EngineBehavior interface inside Vehicle instead of subclassing every engine combination.
+- **7.6 Dependency Injection Fundamentals** ([`DiDemo.java`](Topic_Practice/DiDemo.java)): Demonstrate constructor dependency injection wiring an InMemoryRepo into UserManager.
+- **7.7 Programming to an Interface** ([`ProgramToInterface.java`](Topic_Practice/ProgramToInterface.java)): Write a method void printAll(Collection<String> items) using the Collection interface rather than ArrayList.
+- **7.8 Separation of Concerns** ([`SocDemo.java`](Topic_Practice/SocDemo.java)): Separate Model (Book), Service (LibraryService validation), and Repository (BookStore) layers.
+- **7.9 Encapsulation and Information Hiding in Design** ([`TellDontAsk.java`](Topic_Practice/TellDontAsk.java)): Follow 'Tell, don't ask' by giving Wallet a debit(double) method instead of getBalance()/setBalance().
+- **7.10 UML Class Diagrams** ([`UmlToCode.java`](Topic_Practice/UmlToCode.java)): Translate a simple UML class box (Account: -balance:double, +deposit(amt), +getBalance()) into Java.
+- **7.11 Object Relationships and Multiplicity** ([`MultiplicityDemo.java`](Topic_Practice/MultiplicityDemo.java)): Model a 1-to-many Customer -> List<Order> relationship with an unmodifiable getter.
+- **7.12 Introduction to Low-Level Design (LLD)** ([`MiniLld.java`](Topic_Practice/MiniLld.java)): Sketch core Elevator entities (Direction enum, Request record, Elevator class) with a moveTo() method.
+- **7.13 Refactoring and Code Smells** ([`SmellRefactor.java`](Topic_Practice/SmellRefactor.java)): Eliminate a switch-on-type smell using a Map<String, Discount> strategy lookup.
+- **7.14 Unit Testing Fundamentals Using JUnit 5** ([`UnitTestMini.java`](Topic_Practice/UnitTestMini.java)): Write a standalone Arrange-Act-Assert unit test verifying a Calculator.divide(10, 0) throws ArithmeticException.
+
+**Module 7 Bulk MCQs CSV:** [`Module_07_MCQs.csv`](Module_07_MCQs.csv)
