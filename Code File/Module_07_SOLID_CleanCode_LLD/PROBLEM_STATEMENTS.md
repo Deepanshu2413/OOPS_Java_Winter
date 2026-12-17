@@ -88,3 +88,21 @@ Prints each unit test's `[PASS]` status and summary report (`4/4 tests passed`),
 - **7.14 Unit Testing Fundamentals Using JUnit 5** ([`UnitTestMini.java`](Topic_Practice/UnitTestMini.java)): Write a standalone Arrange-Act-Assert unit test verifying a Calculator.divide(10, 0) throws ArithmeticException.
 
 **Module 7 Bulk MCQs CSV:** [`Module_07_MCQs.csv`](Module_07_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Coding - Refactor Online Order System](https://www.codechef.com/practice/course/lld/LLDFND/problems/LLDPROB10)** — Solution: [`Class_Lab_Practice/L01_OnlineOrderSystemLLD.java`](Class_Lab_Practice/L01_OnlineOrderSystemLLD.java)
+- **Lab Q2. [Coding - Design a Storage Management System](https://www.codechef.com/practice/course/lld/LLDCLEANCD2/problems/CNCDTWO11)** — Solution: [`Class_Lab_Practice/L02_StorageManagementSystemLLD.java`](Class_Lab_Practice/L02_StorageManagementSystemLLD.java)
+- **Lab Q3. [Coding - Design a Library Management System](https://www.codechef.com/practice/course/lld/LLDFND/problems/LLDPROB12)** — Solution: [`Class_Lab_Practice/L03_LibraryManagementSystemLLD.java`](Class_Lab_Practice/L03_LibraryManagementSystemLLD.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Employee Payroll Management System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO10)** — Solution: [`Home_Practice/Q01_EmployeePayrollSystem.java`](Home_Practice/Q01_EmployeePayrollSystem.java)
+- **Q2. [Smart Restaurant Management System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO11)** — Solution: [`Home_Practice/Q02_SmartRestaurantSystem.java`](Home_Practice/Q02_SmartRestaurantSystem.java)
+- **Q3. [Transportation Dispatch System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO13)** — Solution: [`Home_Practice/Q03_TransportationDispatchSystem.java`](Home_Practice/Q03_TransportationDispatchSystem.java)
+- **Q4. [Credit score](https://www.codechef.com/LTIME106C/problems/CREDSCORE)** — Solution: [`Home_Practice/Q04_CreditScore.java`](Home_Practice/Q04_CreditScore.java)
+- **Q5. [Energy Device Billing](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND13)** — Solution: [`Home_Practice/Q05_EnergyDeviceBilling.java`](Home_Practice/Q05_EnergyDeviceBilling.java)

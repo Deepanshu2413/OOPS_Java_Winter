@@ -87,3 +87,21 @@ Processes UPI and Card payments, prints resolved interface tags and static polic
 - **2.9 The final Keyword** ([`FinalDemo.java`](Topic_Practice/FinalDemo.java)): Show a final class Constants, a final method rules(), and a final List reference whose elements can still be added.
 
 **Module 2 Bulk MCQs CSV:** [`Module_02_MCQs.csv`](Module_02_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Lab - Bank Account Management System](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND05)** — Solution: [`Class_Lab_Practice/L01_BankAccountManagementSystem.java`](Class_Lab_Practice/L01_BankAccountManagementSystem.java)
+- **Lab Q2. [Worked Example - Employee and Manager Salary](https://www.codechef.com/learn/course/oops-java/BBSNBZ/problems/ZVKUSK18)** — Solution: [`Class_Lab_Practice/L02_EmployeeAndManagerSalary.java`](Class_Lab_Practice/L02_EmployeeAndManagerSalary.java)
+- **Lab Q3. [Expedition Fleet Management](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND03)** — Solution: [`Class_Lab_Practice/L03_ExpeditionFleetManagement.java`](Class_Lab_Practice/L03_ExpeditionFleetManagement.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Olympics Ranking](https://www.codechef.com/problems/OLYRANK)** — Solution: [`Home_Practice/Q01_OlympicsRanking.java`](Home_Practice/Q01_OlympicsRanking.java)
+- **Q2. [Create a Dog Object](https://www.codechef.com/learn/course/oops-java/HTVZVQ/problems/HDHCEH15)** — Solution: [`Home_Practice/Q02_CreateDogObject.java`](Home_Practice/Q02_CreateDogObject.java)
+- **Q3. [Dog Class with Getters](https://www.codechef.com/learn/course/oops-java/TLBFQE/problems/UKORHI19)** — Solution: [`Home_Practice/Q03_DogClassWithGetters.java`](Home_Practice/Q03_DogClassWithGetters.java)
+- **Q4. [Cricket Ranking](https://www.codechef.com/START6C/problems/CRICRANK)** — Solution: [`Home_Practice/Q04_CricketRanking.java`](Home_Practice/Q04_CricketRanking.java)
+- **Q5. [Vehicle Abstraction](https://www.codechef.com/learn/course/oops-java/CBSTBY/problems/NAJKFV05)** — Solution: [`Home_Practice/Q05_VehicleAbstraction.java`](Home_Practice/Q05_VehicleAbstraction.java)

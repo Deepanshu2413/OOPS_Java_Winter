@@ -93,3 +93,21 @@ Displays exhaustive switch event logs, validation error on invalid record constr
 - **5.18 Overview of Java 17, Java 21 and Java 25** ([`ModernSwitchDemo.java`](Topic_Practice/ModernSwitchDemo.java)): Use Java 17 sealed interfaces + Java 21 pattern-matching switch with a guard to compute shape areas.
 
 **Module 5 Bulk MCQs CSV:** [`Module_05_MCQs.csv`](Module_05_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Generic Maximum Finder](https://www.codechef.com/practice/course/advanced-java/JAVAFEATURE/problems/GENERICS01)** — Solution: [`Class_Lab_Practice/L01_GenericMaximumFinder.java`](Class_Lab_Practice/L01_GenericMaximumFinder.java)
+- **Lab Q2. [Discount Engine](https://www.codechef.com/practice/course/advanced-java/JAVAFEATURE/problems/DISCOUNTENG)** — Solution: [`Class_Lab_Practice/L02_DiscountEngine.java`](Class_Lab_Practice/L02_DiscountEngine.java)
+- **Lab Q3. [Distinct Even Squares](https://www.codechef.com/practice/course/advanced-java/JAVAFEATURE/problems/DISTINCTEVEN)** — Solution: [`Class_Lab_Practice/L03_DistinctEvenSquares.java`](Class_Lab_Practice/L03_DistinctEvenSquares.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [K-th Maximum](https://www.codechef.com/problems/KMAX2)** — Solution: [`Home_Practice/Q01_KthMaximum.java`](Home_Practice/Q01_KthMaximum.java)
+- **Q2. [Student Details with Static Members](https://www.codechef.com/learn/course/oops-java/BZGBSV/problems/CDNFAR03)** — Solution: [`Home_Practice/Q02_StudentDetailsStaticMembers.java`](Home_Practice/Q02_StudentDetailsStaticMembers.java)
+- **Q3. [Smart City Energy Grid Optimization Using OOP](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND04)** — Solution: [`Home_Practice/Q03_SmartCityEnergyGridOOP.java`](Home_Practice/Q03_SmartCityEnergyGridOOP.java)
+- **Q4. [Employee Salary Management System](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND06)** — Solution: [`Home_Practice/Q04_EmployeeSalaryManagement.java`](Home_Practice/Q04_EmployeeSalaryManagement.java)
+- **Q5. [Large Small Sum](https://www.codechef.com/practice/course/advanced-java/JAVASORTING/problems/DPNMAO08)** — Solution: [`Home_Practice/Q05_LargeSmallSum.java`](Home_Practice/Q05_LargeSmallSum.java)

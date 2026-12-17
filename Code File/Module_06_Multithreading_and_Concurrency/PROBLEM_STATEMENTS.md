@@ -91,3 +91,21 @@ Prints parallel `Callable` sum (`50005000`), `CompletableFuture` enriched order 
 - **6.21 Virtual Threads (Java 21)** ([`VirtualThreadMini.java`](Topic_Practice/VirtualThreadMini.java)): Spawn 100 Java 21 virtual threads using Executors.newVirtualThreadPerTaskExecutor().
 
 **Module 6 Bulk MCQs CSV:** [`Module_06_MCQs.csv`](Module_06_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Bounded Producer-Consumer System](https://www.codechef.com/practice/course/advanced-java/MULTTHREAD/problems/PRODCONS)** — Solution: [`Class_Lab_Practice/L01_BoundedProducerConsumer.java`](Class_Lab_Practice/L01_BoundedProducerConsumer.java)
+- **Lab Q2. [Concurrent Ticket Booking](https://www.codechef.com/practice/course/advanced-java/MULTTHREAD/problems/RACECOND)** — Solution: [`Class_Lab_Practice/L02_ConcurrentTicketBooking.java`](Class_Lab_Practice/L02_ConcurrentTicketBooking.java)
+- **Lab Q3. [Coordinated Odd-Even Number Printing](https://www.codechef.com/practice/course/advanced-java/MULTTHREAD/problems/RACECONDLAB2)** — Solution: [`Class_Lab_Practice/L03_CoordinatedOddEvenPrinting.java`](Class_Lab_Practice/L03_CoordinatedOddEvenPrinting.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Drone Fleet Energy Management](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND02J)** — Solution: [`Home_Practice/Q01_DroneFleetEnergy.java`](Home_Practice/Q01_DroneFleetEnergy.java)
+- **Q2. [Employee Payroll Management System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO10)** — Solution: [`Home_Practice/Q02_EmployeePayrollSystem.java`](Home_Practice/Q02_EmployeePayrollSystem.java)
+- **Q3. [Transportation Dispatch System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO13)** — Solution: [`Home_Practice/Q03_TransportationDispatchSystem.java`](Home_Practice/Q03_TransportationDispatchSystem.java)
+- **Q4. [Chef and Dine](https://www.codechef.com/problems/CHEFDINE)** — Solution: [`Home_Practice/Q04_ChefAndDine.java`](Home_Practice/Q04_ChefAndDine.java)
+- **Q5. [Chef and String](https://www.codechef.com/problems/CHEFSTLT)** — Solution: [`Home_Practice/Q05_ChefAndTwoStrings.java`](Home_Practice/Q05_ChefAndTwoStrings.java)

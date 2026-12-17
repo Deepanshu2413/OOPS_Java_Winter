@@ -88,3 +88,21 @@ Prints clean step-by-step Vending Machine state transitions, change returned, ca
 - **10.9 Assessment Strategy and Tips** ([`EdgeCaseSafe.java`](Topic_Practice/EdgeCaseSafe.java)): Demonstrate defensive edge-case handling (null, empty array, single element) in a findMax helper.
 
 **Module 10 Bulk MCQs CSV:** [`Module_10_MCQs.csv`](Module_10_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Group Anagrams](https://www.codechef.com/practice/course/advanced-java/MAPCOLL/problems/HASHMAP04)** — Solution: [`Class_Lab_Practice/L01_GroupAnagrams.java`](Class_Lab_Practice/L01_GroupAnagrams.java)
+- **Lab Q2. [Category Sales Summary](https://www.codechef.com/practice/course/advanced-java/JAVACOLLMIS/problems/CATEGORYSALE)** — Solution: [`Class_Lab_Practice/L02_CategorySalesSummary.java`](Class_Lab_Practice/L02_CategorySalesSummary.java)
+- **Lab Q3. [Implementation - Parking Lot System](https://www.codechef.com/practice/course/lld/LLDPROJ01/problems/LLDPROB016)** — Solution: [`Class_Lab_Practice/L03_ParkingLotSystemLLD.java`](Class_Lab_Practice/L03_ParkingLotSystemLLD.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Longest Palindrome](https://www.codechef.com/IARCSJUD/problems/LONGPALI)** — Solution: [`Home_Practice/Q01_LongestPalindrome.java`](Home_Practice/Q01_LongestPalindrome.java)
+- **Q2. [Movie Hype](https://www.codechef.com/problems/MOVHYPE)** — Solution: [`Home_Practice/Q02_MovieHype.java`](Home_Practice/Q02_MovieHype.java)
+- **Q3. [Empty Intersection](https://www.codechef.com/problems/EMPTYINT)** — Solution: [`Home_Practice/Q03_EmptyIntersection.java`](Home_Practice/Q03_EmptyIntersection.java)
+- **Q4. [Drone Fleet Energy Management](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND02J)** — Solution: [`Home_Practice/Q04_DroneFleetEnergy.java`](Home_Practice/Q04_DroneFleetEnergy.java)
+- **Q5. [Energy Device Billing](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND13)** — Solution: [`Home_Practice/Q05_EnergyDeviceBilling.java`](Home_Practice/Q05_EnergyDeviceBilling.java)

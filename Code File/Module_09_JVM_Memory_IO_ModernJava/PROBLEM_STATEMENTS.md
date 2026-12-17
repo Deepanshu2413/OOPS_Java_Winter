@@ -91,3 +91,21 @@ Confirms `static` field is not part of serialized state, `transient` secret is r
 - **9.14 Modern Java Features** ([`ModernCombo.java`](Topic_Practice/ModernCombo.java)): Use Java 15 text blocks, Java 16 record, and Java 21 pattern-matching switch together.
 
 **Module 9 Bulk MCQs CSV:** [`Module_09_MCQs.csv`](Module_09_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [File Reader with Exception Handling](https://www.codechef.com/learn/course/advanced-java/AJPCBP/problems/MLRHZM03)** — Solution: [`Class_Lab_Practice/L01_FileReaderExceptionHandling.java`](Class_Lab_Practice/L01_FileReaderExceptionHandling.java)
+- **Lab Q2. [Read Cities File](https://www.codechef.com/learn/course/java/JAVANEW31/problems/TWOLMM15)** — Solution: [`Class_Lab_Practice/L02_ReadCitiesFile.java`](Class_Lab_Practice/L02_ReadCitiesFile.java)
+- **Lab Q3. [Save User Details](https://www.codechef.com/learn/course/java/JAVANEW31/problems/TWOLMM23)** — Solution: [`Class_Lab_Practice/L03_SaveUserDetailsFile.java`](Class_Lab_Practice/L03_SaveUserDetailsFile.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Hello World in Java](https://www.codechef.com/learn/course/java/JAVANEW01/problems/JAVAPROB03B)** — Solution: [`Home_Practice/Q01_HelloWorldInJava.java`](Home_Practice/Q01_HelloWorldInJava.java)
+- **Q2. [Enormous Input Test](https://www.codechef.com/problems/INTEST)** — Solution: [`Home_Practice/Q02_EnormousInputTest.java`](Home_Practice/Q02_EnormousInputTest.java)
+- **Q3. [Chef and Digits of Large Numbers](https://www.codechef.com/problems/CDIGLNUM)** — Solution: [`Home_Practice/Q03_ChefAndDigitsOfLargeNumbers.java`](Home_Practice/Q03_ChefAndDigitsOfLargeNumbers.java)
+- **Q4. [Sum of Digits](https://www.codechef.com/problems/FLOW006)** — Solution: [`Home_Practice/Q04_SumOfDigits.java`](Home_Practice/Q04_SumOfDigits.java)
+- **Q5. [First and Last Digit](https://www.codechef.com/problems/FLOW008)** — Solution: [`Home_Practice/Q05_HelpingChefFlow008.java`](Home_Practice/Q05_HelpingChefFlow008.java)

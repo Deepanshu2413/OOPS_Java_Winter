@@ -97,3 +97,21 @@ Prints sorted word counts, LRU eviction trace, collision-bucket retrieval verifi
 - **4.18 Time Complexity of Common Collection Operations** ([`ComplexityCompare.java`](Topic_Practice/ComplexityCompare.java)): Store and print a quick O(1)/O(log n) lookup comparison using HashSet (O(1) avg) vs TreeSet (O(log n)).
 
 **Module 4 Bulk MCQs CSV:** [`Module_04_MCQs.csv`](Module_04_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Banking Transaction with Nested Exception Handling](https://www.codechef.com/learn/course/advanced-java/AJPCBP/problems/MLRHZM20)** — Solution: [`Class_Lab_Practice/L01_BankingTransactionExceptions.java`](Class_Lab_Practice/L01_BankingTransactionExceptions.java)
+- **Lab Q2. [Build Your Own ArrayList](https://www.codechef.com/practice/course/advanced-java/COLLECTIONFW/problems/LIST06)** — Solution: [`Class_Lab_Practice/L02_BuildYourOwnArrayList.java`](Class_Lab_Practice/L02_BuildYourOwnArrayList.java)
+- **Lab Q3. [Second Most Frequent Word](https://www.codechef.com/practice/course/advanced-java/MAPCOLL/problems/HASHMAP06)** — Solution: [`Class_Lab_Practice/L03_SecondMostFrequentWord.java`](Class_Lab_Practice/L03_SecondMostFrequentWord.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Discrepancies in the Voters List](https://www.codechef.com/IARCSJUD/problems/VOTERSDI)** — Solution: [`Home_Practice/Q01_DiscrepanciesInVotersList.java`](Home_Practice/Q01_DiscrepanciesInVotersList.java)
+- **Q2. [Sorting Rows of Numbers](https://www.codechef.com/IARCSJUD/problems/SORTROWS)** — Solution: [`Home_Practice/Q02_SortingRowsOfNumbers.java`](Home_Practice/Q02_SortingRowsOfNumbers.java)
+- **Q3. [Chef and Vote](https://www.codechef.com/problems/CVOTE)** — Solution: [`Home_Practice/Q03_ChefOfTheYearVote.java`](Home_Practice/Q03_ChefOfTheYearVote.java)
+- **Q4. [Chef and Pairing](https://www.codechef.com/problems/CHFPLN)** — Solution: [`Home_Practice/Q04_ChefAndPairing.java`](Home_Practice/Q04_ChefAndPairing.java)
+- **Q5. [Distinct Elements](https://www.codechef.com/problems/DISTELE)** — Solution: [`Home_Practice/Q05_DistinctElements.java`](Home_Practice/Q05_DistinctElements.java)

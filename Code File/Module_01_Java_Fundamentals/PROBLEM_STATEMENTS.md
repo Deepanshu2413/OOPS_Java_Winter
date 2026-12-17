@@ -96,3 +96,21 @@ Prints static initialization trace, details of employees created via all 3 const
 - **1.16 Object Creation and Object Lifecycle** ([`LifecycleDemo.java`](Topic_Practice/LifecycleDemo.java)): Create an object inside a helper method and another via Class.forName reflection, then make a reference null so it becomes eligible for GC.
 
 **Module 1 Bulk MCQs CSV:** [`Module_01_MCQs.csv`](Module_01_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Total Expenses](https://www.codechef.com/problems/FLOW009)** — Solution: [`Class_Lab_Practice/L01_TotalExpenses.java`](Class_Lab_Practice/L01_TotalExpenses.java)
+- **Lab Q2. [Trace of Matrix](https://www.codechef.com/practice/course/1-star-difficulty-problems/DIFF1200/problems/TRACE)** — Solution: [`Class_Lab_Practice/L02_TraceOfMatrix.java`](Class_Lab_Practice/L02_TraceOfMatrix.java)
+- **Lab Q3. [Rectangle with Overloaded Constructors](https://www.codechef.com/learn/course/oops-java/FRDUDO/problems/GBQKIC15)** — Solution: [`Class_Lab_Practice/L03_RectangleConstructors.java`](Class_Lab_Practice/L03_RectangleConstructors.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Add Two Numbers](https://www.codechef.com/problems/FLOW001)** — Solution: [`Home_Practice/Q01_AddTwoNumbers.java`](Home_Practice/Q01_AddTwoNumbers.java)
+- **Q2. [Find Remainder](https://www.codechef.com/problems/FLOW002)** — Solution: [`Home_Practice/Q02_FindRemainder.java`](Home_Practice/Q02_FindRemainder.java)
+- **Q3. [Sum of Digits](https://www.codechef.com/problems/FLOW006)** — Solution: [`Home_Practice/Q03_SumOfDigits.java`](Home_Practice/Q03_SumOfDigits.java)
+- **Q4. [Reverse The Number](https://www.codechef.com/problems/FLOW007)** — Solution: [`Home_Practice/Q04_ReverseTheNumber.java`](Home_Practice/Q04_ReverseTheNumber.java)
+- **Q5. [First and Last Digit](https://www.codechef.com/problems/FLOW008)** — Solution: [`Home_Practice/Q05_HelpingChefFlow008.java`](Home_Practice/Q05_HelpingChefFlow008.java)

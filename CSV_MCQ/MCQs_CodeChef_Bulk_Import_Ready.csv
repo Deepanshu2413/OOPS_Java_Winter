@@ -46,7 +46,7 @@ HashMap Java 8 Treeification,"In Java 8+ HashMap, when does a bucket's linked li
 Fail-Fast Iterator Modification,"What happens when running the following Java code?
 
 ```java
-List<Integer> list = new ArrayList<>(List.of(1, 2, 3));
+List<Integer> list = new ArrayList<>(List.of(1, 2, 3, 4));
 for (Integer x : list) {
     if (x == 2) list.remove(x);
 }

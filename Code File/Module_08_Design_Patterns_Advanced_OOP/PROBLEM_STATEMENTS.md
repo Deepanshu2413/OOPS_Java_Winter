@@ -80,3 +80,21 @@ Prints undoable text edits, automatic observer alerts on state transitions, temp
 - **8.13 Design Patterns in Real-World Java Frameworks** ([`FrameworkPatternMini.java`](Topic_Practice/FrameworkPatternMini.java)): Demonstrate Java's built-in Decorator pattern using BufferedReader wrapping StringReader (or FileReader).
 
 **Module 8 Bulk MCQs CSV:** [`Module_08_MCQs.csv`](Module_08_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Application Configuration Manager](https://www.codechef.com/practice/course/advanced-java/DPATTERN/problems/DPATTERNLAB2)** — Solution: [`Class_Lab_Practice/L01_ApplicationConfigSingleton.java`](Class_Lab_Practice/L01_ApplicationConfigSingleton.java)
+- **Lab Q2. [Observer Design Pattern - Lab](https://www.codechef.com/practice/course/advanced-java/DPATTERN/problems/DPATTERNLAB3)** — Solution: [`Class_Lab_Practice/L02_WeatherObserverPattern.java`](Class_Lab_Practice/L02_WeatherObserverPattern.java)
+- **Lab Q3. [Implementation - Vending Machine Engine](https://www.codechef.com/practice/course/lld/LLDPROJ01/problems/LLDPROB012)** — Solution: [`Class_Lab_Practice/L03_VendingMachineStatePattern.java`](Class_Lab_Practice/L03_VendingMachineStatePattern.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Smart Restaurant Management System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO11)** — Solution: [`Home_Practice/Q01_SmartRestaurantSystem.java`](Home_Practice/Q01_SmartRestaurantSystem.java)
+- **Q2. [Transportation Dispatch System](https://www.codechef.com/practice/course/lld/LLDSOLIDTWO/problems/SOLIDTWO13)** — Solution: [`Home_Practice/Q02_TransportationDispatchSystem.java`](Home_Practice/Q02_TransportationDispatchSystem.java)
+- **Q3. [Age Category](https://www.codechef.com/COMA2022/problems/AGECAT1)** — Solution: [`Home_Practice/Q03_AgeCategory.java`](Home_Practice/Q03_AgeCategory.java)
+- **Q4. [Energy Device Billing](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND13)** — Solution: [`Home_Practice/Q04_EnergyDeviceBilling.java`](Home_Practice/Q04_EnergyDeviceBilling.java)
+- **Q5. [Smart City Energy Grid Optimization](https://www.codechef.com/practice/course/advanced-java/JAVAOOP/problems/OOPSFUND04)** — Solution: [`Home_Practice/Q05_SmartCityEnergyGrid.java`](Home_Practice/Q05_SmartCityEnergyGrid.java)

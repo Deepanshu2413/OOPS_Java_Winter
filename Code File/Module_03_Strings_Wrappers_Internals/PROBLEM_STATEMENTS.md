@@ -91,3 +91,21 @@ Shows `HashSet.contains()` failing for `BrokenBookKey` and succeeding for `Valid
 - **3.17 final, finally and finalize() Differences** ([`FinalFinallyDemo.java`](Topic_Practice/FinalFinallyDemo.java)): Demonstrate final (constant), finally (guaranteed cleanup block), and AutoCloseable try-with-resources instead of deprecated finalize().
 
 **Module 3 Bulk MCQs CSV:** [`Module_03_MCQs.csv`](Module_03_MCQs.csv)
+
+---
+
+## Class Lab Practice Problems (CodeChef — 3 Problems)
+
+- **Lab Q1. [Longest Palindromic Substring](https://www.codechef.com/practice/course/arrays-strings-advanced/STRINGSP06/problems/LONGESTPALIN)** — Solution: [`Class_Lab_Practice/L01_LongestPalindromicSubstring.java`](Class_Lab_Practice/L01_LongestPalindromicSubstring.java)
+- **Lab Q2. [Chef and Character Frequency Sort](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/FREQUENCYSOR)** — Solution: [`Class_Lab_Practice/L02_CharacterFrequencySort.java`](Class_Lab_Practice/L02_CharacterFrequencySort.java)
+- **Lab Q3. [Sum of Beauty of All Substrings](https://www.codechef.com/practice/course/arrays-strings-advanced/STRINGSP06/problems/SUBSTRINGSUM)** — Solution: [`Class_Lab_Practice/L03_SumOfBeautyOfSubstrings.java`](Class_Lab_Practice/L03_SumOfBeautyOfSubstrings.java)
+
+---
+
+## Home Practice Coding Problems (CodeChef — 5 Problems)
+
+- **Q1. [Lapindromes](https://www.codechef.com/problems/LAPIN)** — Solution: [`Home_Practice/Q01_Lapindromes.java`](Home_Practice/Q01_Lapindromes.java)
+- **Q2. [Chef and String](https://www.codechef.com/problems/CHEFSTLT)** — Solution: [`Home_Practice/Q02_ChefAndTwoStrings.java`](Home_Practice/Q02_ChefAndTwoStrings.java)
+- **Q3. [Two Strings](https://www.codechef.com/problems/TWOSTR)** — Solution: [`Home_Practice/Q03_TwoStrings.java`](Home_Practice/Q03_TwoStrings.java)
+- **Q4. [String Palindromes](https://www.codechef.com/problems/STRPALIN)** — Solution: [`Home_Practice/Q04_PalindromicSubstrings.java`](Home_Practice/Q04_PalindromicSubstrings.java)
+- **Q5. [Alternating String](https://www.codechef.com/START31C/problems/ALTSTR)** — Solution: [`Home_Practice/Q05_AlternatingString.java`](Home_Practice/Q05_AlternatingString.java)
