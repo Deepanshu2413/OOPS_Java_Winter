@@ -1,6 +1,4 @@
-// Module 10 — Home Practice Q3: Empty Intersection
-// CodeChef URL: https://www.codechef.com/problems/EMPTYINT
-// Copy-Paste Ready for CodeChef: Submit this file directly without renaming any class.
+
 
 import java.io.BufferedReader;
 import java.io.IOException;
