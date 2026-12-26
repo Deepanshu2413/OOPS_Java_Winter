@@ -1,48 +1,31 @@
-// Module 1 — Class Lab Q2: Trace of Matrix
-// CodeChef URL: https://www.codechef.com/practice/course/1-star-difficulty-problems/DIFF1200/problems/TRACE
-// Copy-Paste Note: Submit entire file directly on CodeChef without renaming any class.
+import java.util.Scanner;
 
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.util.StringTokenizer;
-
-class Codechef {
-    public static void main(String[] args) throws IOException {
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        String tLine = br.readLine();
-        if (tLine == null) return;
-        int t = Integer.parseInt(tLine.trim());
-        StringBuilder sb = new StringBuilder();
-
-        while (t-- > 0) {
-            int n = Integer.parseInt(br.readLine().trim());
-            long[][] a = new long[n][n];
-            for (int i = 0; i < n; i++) {
-                StringTokenizer st = new StringTokenizer(br.readLine());
-                for (int j = 0; j < n; j++) {
-                    while (!st.hasMoreTokens()) st = new StringTokenizer(br.readLine());
-                    a[i][j] = Long.parseLong(st.nextToken());
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            int[][] A = new int[N][N];
+            for (int i = 0; i < N; i++) {
+                for (int j = 0; j < N; j++) {
+                    A[i][j] = sc.nextInt();
                 }
             }
-
-            long best = Long.MIN_VALUE;
-            for (int startRow = 0; startRow < n; startRow++) {
-                long cur = 0;
-                for (int r = startRow, c = 0; r < n && c < n; r++, c++) {
-                    cur = Math.max(a[r][c], cur + a[r][c]);
-                    best = Math.max(best, cur);
+            int maxTrace = 0;
+            for (int i = 0; i < N; i++) {
+                for (int j = 0; j < N; j++) {
+                    int trace = 0;
+                    for (int k = 0; i + k < N && j + k < N; k++) {
+                        trace += A[i + k][j + k];
+                        if (trace > maxTrace) {
+                            maxTrace = trace;
+                        }
+                    }
                 }
             }
-            for (int startCol = 1; startCol < n; startCol++) {
-                long cur = 0;
-                for (int r = 0, c = startCol; r < n && c < n; r++, c++) {
-                    cur = Math.max(a[r][c], cur + a[r][c]);
-                    best = Math.max(best, cur);
-                }
-            }
-            sb.append(best).append('\n');
+            System.out.println(maxTrace);
         }
-        System.out.print(sb);
+        sc.close();
     }
 }
